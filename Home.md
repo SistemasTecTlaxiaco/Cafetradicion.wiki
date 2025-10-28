@@ -819,10 +819,6 @@ href="file:///C:/Users/edgar/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 
 
 ***
-![Imagen de WhatsApp 2025-10-24 a las 15 25 55_bc13c245](https://github.com/user-attachments/assets/2841bf0a-7925-48ab-bc71-1e894f4929f4)
-
-
-![Imagen de WhatsApp 2025-10-24 a las 15 13 51_e3fe9ac0](https://github.com/user-attachments/assets/71973c1a-8b36-4270-8537-9e6421155dfd)
 
 
  <w:WordDocument>
