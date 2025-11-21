@@ -1,17 +1,55 @@
-# tabla de objetivos
-OBJ| Objetivo
+# ENTIDADES:
+1.	Productores 
+2.	Cliente 
+3.	Ventas
+4.	compras 
+5.	inventario
+***
+
+# OBJETIVOS
+
+OBJ-01 | Gestionar productores
 -- | --
-1 | Registrar pedidos, incluir opción de pedidos en mesa, para llevar y con envío a domicilio
-2 | Gestionar menús y productos, actualizar precios, ingredientes y disponibilidad
-3 | Calcular automáticamente totales, impuestos, descuentos y puntos de clientes frecuentes
-4 | Procesar pagos en efectivo, transferencia, tarjeta o plataformas digitales
-5 | Registrar ventas diarias, realizar cortes de caja automáticos y almacenar historial
-6 | Controlar el inventario de insumos de cafetería y productos de café artesanal
-7 | Gestionar usuarios y roles, asignar permisos a meseros, encargados y administradores
-8 | Registrar clientes frecuentes, historial de compras, puntos acumulados y preferencias
-9 | Registrar peticiones especiales como personalización de bebidas o sustitución de ingredientes
-10 | Generar reportes estadísticos, mostrar productos más vendidos, horarios y desempeño
-11 | Emitir comprobantes o tickets digitales e impresos con desglose de precios e impuestos
-12 | Operar sin conexión a internet y sincronizar datos al restablecer la red
-13 | Realizar respaldos automáticos al final del día para proteger la información
-14 | Escalar el sistema para permitir integración de nuevas sucursales o puntos de venta
+DESCRIPCION | Supervisa la   transformación de insumos de producción(en nuestro caso café)
+COMENTARIOS |  
+
+OBJ-02 | Gestionar clientes
+-- | --
+DESCRIPCION | el sistema debe registrar, consultar, clasificar y actualizar informacion de los clientes
+COMENTARIOS |  
+
+OBJ-03 | Gestionar productos
+-- | --
+DESCRIPCION | disponibilidad,   precio de compra y descuentos
+COMENTARIOS |  
+
+OBJ-04 | Gestionar ventas
+-- | --
+DESCRIPCION | Registro de ventas,   registros de corte de caja
+COMENTARIOS |  
+
+
+OBJ-05 | Gestionar inventario
+-- | --
+DESCRIPCION | Insumo del café,   cantidad, actualización de los insumos, guardar, eliminar , agregar
+COMENTARIOS |  
+
+
+OBJ-06 | Gestionar y   registrar pedidos
+-- | --
+DESCRIPCION | Registro de pedidos,   estado (pendiente, entregado), historial por cliente
+COMENTARIOS |  
+
+
+OBJ-07 | Gestionar usuarios y   roles
+-- | --
+DESCRIPCION | Registro de   usuarios, asignación de roles (mesero, administrador, gerente)
+COMENTARIOS |  
+
+
+OBJ-08 | procesar pagos
+-- | --
+DESCRIPCION | Administrar formas   de pago
+COMENTARIOS |  
+
+
