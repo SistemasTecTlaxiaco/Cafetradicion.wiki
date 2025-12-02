@@ -19,7 +19,36 @@ Excepciones
 ## Paso 4: Si ya existe un productor con datos duplicados, se notifica y se solicita corrección.
 Frecuencia / Importancia
 Frecuencia: 50 veces/día
-Importancia: Alta (base de datos principal del sistema)
+Importancia: Alta 
 ***
+# RF-01-02 – Editar, eliminar y consultar productores
+
+Campo | Descripción
+-- | --
+Código | RF-01-02
+Nombre del   requerimiento | Editar,   eliminar y consultar productores
+Objetivos   asociados | OBJ-01   Gestionar productores
+Descripción | El sistema   deberá permitir editar información de productores, eliminarlos y consultar su   registro general.
+Precondición | El usuario   tiene permisos administrativos.
+
+## Secuencia normal
+1.	El usuario accede a la lista de productores.
+2.	Selecciona un productor.
+3.	Elige entre editar, eliminar o consultar.
+4.	El sistema muestra el detalle.
+5.	El usuario confirma la acción.
+6.	El sistema actualiza o elimina el registro.
+## Excepciones
+•	Eliminar: Si el productor tiene registros vinculados (ventas, producción), el sistema bloquea la eliminación.
+## Frecuencia / Importancia
+•	Frecuencia: 40 veces/día
+•	Importancia: Alta
+***  
+
+ 
+
+
+
+
 
 
