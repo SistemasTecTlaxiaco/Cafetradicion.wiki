@@ -58,31 +58,34 @@ Facilita la búsqueda de datos del cliente.
 Actualizar información: Modifica datos de contacto o preferencias del cliente. 
 El sistema debe ser capaz de gestionar las relaciones con los clientes, permitiendo también 
 personalizar la atención y las promociones basadas en sus comportamientos de compra.  
-________________________________________
-3. Productos
+
+***
+
+# 3. Productos
 Los productos son los artículos disponibles para la venta.
 Atributos
-•	Nombre: Ejemplo: café en grano, café molido.
-•	Categoría: Bebidas, postres, insumos, etc.
-•	Precio de compra: Costo de adquisición.
-•	Precio de venta: Precio ofrecido al cliente.
-•	Descuentos: Descuentos aplicables.
+### Nombre: Ejemplo: café en grano, café molido.
+###	Categoría: Bebidas, postres, insumos, etc.
+###	Precio de compra: Costo de adquisición.
+###	Precio de venta: Precio ofrecido al cliente.
+###	Descuentos: Descuentos aplicables.
 Operaciones
-•	Registrar producto: Añade productos al inventario.
-•	Actualizar disponibilidad: Cambia la cantidad disponible.
-•	Políticas de descuento: Configura promociones y descuentos.
-________________________________________
-4. Ventas
+###	Registrar producto: Añade productos al inventario.
+###	Actualizar disponibilidad: Cambia la cantidad disponible.
+###	Políticas de descuento: Configura promociones y descuentos.
+***
+
+#4. Ventas
 Las ventas representan transacciones realizadas entre el café y los clientes.
 Atributos
-•	Detalle del producto: Información del producto vendido.
-•	Cantidad: Unidades vendidas.
-•	Precio: Precio de venta.
+###	Detalle del producto: Información del producto vendido.
+###	Cantidad: Unidades vendidas.
+###	Precio: Precio de venta.
 Operaciones
-•	Tickets: Genera tickets de compra.
-•	Comprobantes: Crea comprobantes de pago.
-•	Corte de caja: Realiza cierre diario o por turno.
-•	Consultar historial de ventas: Busca ventas pasadas.
+	Tickets: Genera tickets de compra.
+###	Comprobantes: Crea comprobantes de pago.
+###	Corte de caja: Realiza cierre diario o por turno.
+###	Consultar historial de ventas: Busca ventas pasadas.
 ________________________________________
 5. Insumos
 Materiales básicos usados para preparar los productos del café.
