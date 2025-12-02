@@ -75,7 +75,7 @@ Operaciones
 ###	Políticas de descuento: Configura promociones y descuentos.
 ***
 
-#4. Ventas
+# 4. Ventas
 Las ventas representan transacciones realizadas entre el café y los clientes.
 Atributos
 ###	Detalle del producto: Información del producto vendido.
@@ -88,7 +88,7 @@ Operaciones
 ###	Consultar historial de ventas: Busca ventas pasadas.
 ***
 
-#5. Insumos
+# 5. Insumos
 Materiales básicos usados para preparar los productos del café.
 Atributos
 ###	Ejemplo: Café, azúcar, leche, etc.
@@ -103,7 +103,7 @@ Operaciones
 ###	Consultar historial de movimientos: Registro de entradas/salidas.
 ***
 
-#6. Pedidos
+# 6. Pedidos
 Los pedidos son solicitudes de productos por parte de los clientes.
 Atributos
 ###	IdPedido: Identificador único.
@@ -115,7 +115,7 @@ Operaciones
 ###	Eliminar pedido: Borra un pedido existente.
 ***
 
-#7. Usuarios
+# 7. Usuarios
 Personas que tienen acceso al sistema (empleados, administradores).
 Atributos
 ###	Id: Identificador único.
@@ -127,7 +127,7 @@ Operaciones
 ###	Bitácoras de actividad: Registra acciones realizadas.
 ***
 
-#8. Pagos
+# 8. Pagos
 Proceso mediante el cual los clientes pagan sus compras.
 Atributos
 ###	Pago: Monto pagado.
