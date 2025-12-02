@@ -58,97 +58,75 @@ Facilita la búsqueda de datos del cliente.
 Actualizar información: Modifica datos de contacto o preferencias del cliente. 
 El sistema debe ser capaz de gestionar las relaciones con los clientes, permitiendo también 
 personalizar la atención y las promociones basadas en sus comportamientos de compra.  
-***
-#3. Productos
-Los productos son los artículos vendidos en el café, y deben ser gestionados de manera
-eficiente.
-Atributos:
-Nombre: Nombre del producto (por ejemplo, café en grano, café molido).
-Categoría: Clase a la que pertenece el producto (por ejemplo, bebidas, postres, insumos).
-Precio de compra: Costo de adquisición del producto.
-Precio de venta: Precio al que se vende el producto al cliente.
-Descuentos: Descuentos aplicables a ciertos productos.
-Operaciones:
-Registrar producto: Añade productos al inventario.
-Actualizar disponibilidad: Modifica la cantidad de productos disponibles.
-Políticas de descuento: Configura las políticas de descuento aplicables a ciertos productos
-o promociones.
-Gestionar los productos de manera eficiente es esencial para asegurar la rentabilidad del
-café y la satisfacción del cliente, especialmente en cuanto a la disponibilidad y los precios
-competitivos.
-***
-#4. Ventas
-Las ventas representan las transacciones entre los clientes y el negocio.
-Atributos:
-Detalle del producto: Información sobre los productos vendidos. 
-Cantidad: Número de unidades vendidas.
-Precio: Precio de venta de los productos.
-Operaciones:
-Tickets: Genera los tickets de compra que se entregan a los clientes.
-Comprobantes: Crea comprobantes de pago.
-Corte de caja: Realiza el cierre de caja para contabilizar las ventas realizadas.
-Consultar historial de ventas: Permite acceder a registros de ventas anteriores para análisis.
-Gestionar las ventas de manera adecuada asegura una operativa fluida, y permite al negocio tener
-un control financiero preciso, lo que es crucial para la planificación y la toma de decisiones.
-***
-#5. Insumos
-Los insumos son los materiales básicos necesarios para producir los productos que luego se venden.
-Atributos:
-Ejemplo: Tipo de insumo, como café, azúcar, leche, etc.
-Unidad: La unidad de medida (por ejemplo, kilogramos, litros).
-Stock actual: La cantidad de insumo disponible.
-Stock mínimo: El nivel mínimo de stock que debe mantenerse.
-Empaques: Tipo de empaque en el que se conserva el insumo.
-Operaciones:
-Actualizar cantidades: Actualiza la cantidad disponible de cada insumo.
-Agregar/Eliminar/Modificar insumos: Modifica el registro de insumos, ya sea añadiendo nuevos o
-eliminando los existentes.
-Alertar de stock bajo: Notifica cuando los insumos alcanzan niveles críticos.
-Consultar historial de movimientos: Permite conocer el historial de uso o movimiento de insumos
-dentro del sistema.
-La correcta gestión de los insumos es crucial para asegurar que siempre haya suficiente material
-para la producción sin desperdiciar recursos.
-***
-#6. Pedidos
-Los pedidos son solicitudes realizadas por los clientes para recibir productos en el futuro.
-Atributos:
-IdPedido: Identificador único del pedido.
-Fecha: Fecha en la que se realizó el pedido.
-Cantidades: Detalle de la cantidad de cada producto pedido.
-Operaciones:
-Estados de pedido: Los pedidos pueden tener diferentes estados: pendiente, en proceso,
-entregado.
-Registrar pedido: Añade un nuevo pedido a la base de datos.
-Eliminar pedido: Elimina un pedido existente.
-La gestión de pedidos es esencial para controlar las solicitudes de los clientes,
-especialmente en contextos de entrega o de ventas online
-***
-#7. Usuarios
-Los usuarios son las personas que tienen acceso al sistema, como empleados o
-administradores.
-Atributos:
-Id: Identificador único del usuario.
-Nombre: Nombre del usuario.
-Descripción: Rol o puesto del usuario (administrador, empleado, etc.).
-Correo: Correo electrónico del usuario.
-Operaciones:
-Asignar roles: Asigna un rol específico al usuario, como administrador o vendedor.
-Bitácoras de actividad: Registra las acciones realizadas por cada usuario dentro del
-sistema.
-La gestión de usuarios permite controlar los permisos y roles dentro del sistema,
-garantizando que cada persona tenga acceso solo a las funcionalidades que necesita.
-***
-#8. Pagos
-Los pagos son el proceso mediante el cual los clientes pagan por los productos o servicios
-adquiridos.
-Atributos:
-Pago: Monto pagado.
-Método: Método de pago utilizado (efectivo, tarjeta, puntos).
-Monto: La cantidad pagada.
-Operaciones:
-Consultar historial de pagos: Permite ver los pagos realizados anteriormente.
-Registrar pago: Registra un pago en el sistema, asociando un cliente con una venta o
-pedido.
-La correcta gestión de los pagos es crucial para mantener un control financiero adecuado
-y para ofrecer diferentes opciones de pago a los clientes.
-***
+________________________________________
+3. Productos
+Los productos son los artículos disponibles para la venta.
+Atributos
+•	Nombre: Ejemplo: café en grano, café molido.
+•	Categoría: Bebidas, postres, insumos, etc.
+•	Precio de compra: Costo de adquisición.
+•	Precio de venta: Precio ofrecido al cliente.
+•	Descuentos: Descuentos aplicables.
+Operaciones
+•	Registrar producto: Añade productos al inventario.
+•	Actualizar disponibilidad: Cambia la cantidad disponible.
+•	Políticas de descuento: Configura promociones y descuentos.
+________________________________________
+4. Ventas
+Las ventas representan transacciones realizadas entre el café y los clientes.
+Atributos
+•	Detalle del producto: Información del producto vendido.
+•	Cantidad: Unidades vendidas.
+•	Precio: Precio de venta.
+Operaciones
+•	Tickets: Genera tickets de compra.
+•	Comprobantes: Crea comprobantes de pago.
+•	Corte de caja: Realiza cierre diario o por turno.
+•	Consultar historial de ventas: Busca ventas pasadas.
+________________________________________
+5. Insumos
+Materiales básicos usados para preparar los productos del café.
+Atributos
+•	Ejemplo: Café, azúcar, leche, etc.
+•	Unidad: Kilogramos, litros, etc.
+•	Stock actual: Cantidad disponible.
+•	Stock mínimo: Nivel mínimo aceptable.
+•	Empaques: Tipo de empaque.
+Operaciones
+•	Actualizar cantidades: Cambia la disponibilidad del insumo.
+•	Agregar / Eliminar / Modificar insumos: Gestiona el inventario.
+•	Alertar de stock bajo: Notifica niveles críticos.
+•	Consultar historial de movimientos: Registro de entradas/salidas.
+________________________________________
+6. Pedidos
+Los pedidos son solicitudes de productos por parte de los clientes.
+Atributos
+•	IdPedido: Identificador único.
+•	Fecha: Fecha en que se registró.
+•	Cantidades: Detalle de productos solicitados.
+Operaciones
+•	Estados de pedido: Pendiente, en proceso, entregado.
+•	Registrar pedido: Añade un nuevo pedido.
+•	Eliminar pedido: Borra un pedido existente.
+________________________________________
+7. Usuarios
+Personas que tienen acceso al sistema (empleados, administradores).
+Atributos
+•	Id: Identificador único.
+•	Nombre: Nombre del usuario.
+•	Descripción: Rol o puesto.
+•	Correo: Correo electrónico.
+Operaciones
+•	Asignar roles: Define los permisos del usuario.
+•	Bitácoras de actividad: Registra acciones realizadas.
+________________________________________
+8. Pagos
+Proceso mediante el cual los clientes pagan sus compras.
+Atributos
+•	Pago: Monto pagado.
+•	Método: Efectivo, tarjeta, puntos.
+•	Monto: Cantidad pagada.
+Operaciones
+•	Consultar historial de pagos: Muestra pagos previos.
+•	Registrar pago: Asocia un pago con un cliente, venta o pedido.
+________________________________________
