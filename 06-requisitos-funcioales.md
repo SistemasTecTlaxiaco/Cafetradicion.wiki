@@ -44,7 +44,15 @@ Precondición | El usuario   tiene permisos administrativos.
 •	Frecuencia: 40 veces/día
 •	Importancia: Alta
 ***  
+# RF-01-03 – Supervisar transformación de insumos
 
+Campo|	Descripción
+--|--
+Código	|RF-01-03
+Nombre del requerimiento | Supervisar transformación de insumos
+Objetivos asociados |	OBJ-01 Gestionar productores
+Descripción |	El sistema deberá supervisar las etapas de transformación de insumos (como café) registradas por cada productor.
+Precondición |	Se debe contar con un productor previamente registrado.
  
 
 
