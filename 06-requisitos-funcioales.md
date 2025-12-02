@@ -7,7 +7,8 @@ Nombre del   requerimiento | Registrar   productor
 Objetivos   asociados | OBJ-01   Gestionar productores
 Descripción | El sistema   deberá permitir registrar productores con datos básicos como nombre, contacto   y ubicación.
 Precondición | El usuario   tiene permisos para gestionar productores.
-Secuencia normal
+
+# Secuencia normal
 El usuario accede al módulo “Productores”.
 El sistema muestra el formulario de registro.
 El usuario ingresa nombre, contacto y ubicación.
