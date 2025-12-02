@@ -86,50 +86,54 @@ Operaciones
 ###	Comprobantes: Crea comprobantes de pago.
 ###	Corte de caja: Realiza cierre diario o por turno.
 ###	Consultar historial de ventas: Busca ventas pasadas.
-________________________________________
-5. Insumos
+***
+
+#5. Insumos
 Materiales básicos usados para preparar los productos del café.
 Atributos
-•	Ejemplo: Café, azúcar, leche, etc.
-•	Unidad: Kilogramos, litros, etc.
-•	Stock actual: Cantidad disponible.
-•	Stock mínimo: Nivel mínimo aceptable.
-•	Empaques: Tipo de empaque.
+###	Ejemplo: Café, azúcar, leche, etc.
+###	Unidad: Kilogramos, litros, etc.
+###	Stock actual: Cantidad disponible.
+###	Stock mínimo: Nivel mínimo aceptable.
+###	Empaques: Tipo de empaque.
 Operaciones
-•	Actualizar cantidades: Cambia la disponibilidad del insumo.
-•	Agregar / Eliminar / Modificar insumos: Gestiona el inventario.
-•	Alertar de stock bajo: Notifica niveles críticos.
-•	Consultar historial de movimientos: Registro de entradas/salidas.
-________________________________________
-6. Pedidos
+###	Actualizar cantidades: Cambia la disponibilidad del insumo.
+###	Agregar / Eliminar / Modificar insumos: Gestiona el inventario.
+###	Alertar de stock bajo: Notifica niveles críticos.
+###	Consultar historial de movimientos: Registro de entradas/salidas.
+***
+
+#6. Pedidos
 Los pedidos son solicitudes de productos por parte de los clientes.
 Atributos
-•	IdPedido: Identificador único.
-•	Fecha: Fecha en que se registró.
-•	Cantidades: Detalle de productos solicitados.
+###	IdPedido: Identificador único.
+###	Fecha: Fecha en que se registró.
+###	Cantidades: Detalle de productos solicitados.
 Operaciones
-•	Estados de pedido: Pendiente, en proceso, entregado.
-•	Registrar pedido: Añade un nuevo pedido.
-•	Eliminar pedido: Borra un pedido existente.
-________________________________________
-7. Usuarios
+###	Estados de pedido: Pendiente, en proceso, entregado.
+###	Registrar pedido: Añade un nuevo pedido.
+###	Eliminar pedido: Borra un pedido existente.
+***
+
+#7. Usuarios
 Personas que tienen acceso al sistema (empleados, administradores).
 Atributos
-•	Id: Identificador único.
-•	Nombre: Nombre del usuario.
-•	Descripción: Rol o puesto.
-•	Correo: Correo electrónico.
+###	Id: Identificador único.
+###	Nombre: Nombre del usuario.
+###	Descripción: Rol o puesto.
+###	Correo: Correo electrónico.
 Operaciones
-•	Asignar roles: Define los permisos del usuario.
-•	Bitácoras de actividad: Registra acciones realizadas.
-________________________________________
-8. Pagos
+###	Asignar roles: Define los permisos del usuario.
+###	Bitácoras de actividad: Registra acciones realizadas.
+***
+
+#8. Pagos
 Proceso mediante el cual los clientes pagan sus compras.
 Atributos
-•	Pago: Monto pagado.
-•	Método: Efectivo, tarjeta, puntos.
-•	Monto: Cantidad pagada.
+###	Pago: Monto pagado.
+###	Método: Efectivo, tarjeta, puntos.
+###	Monto: Cantidad pagada.
 Operaciones
-•	Consultar historial de pagos: Muestra pagos previos.
-•	Registrar pago: Asocia un pago con un cliente, venta o pedido.
-________________________________________
+###	Consultar historial de pagos: Muestra pagos previos.
+###	Registrar pago: Asocia un pago con un cliente, venta o pedido.
+***
