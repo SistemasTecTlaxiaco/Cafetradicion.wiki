@@ -54,6 +54,29 @@ Objetivos asociados |	OBJ-01 Gestionar productores
 Descripción |	El sistema deberá supervisar las etapas de transformación de insumos (como café) registradas por cada productor.
 Precondición |	Se debe contar con un productor previamente registrado.
  
+## Secuencia normal
+1.	El usuario accede a “Transformación”.
+2.	Selecciona productor y tipo de insumo.
+3.	Registra etapa realizada (tostado, molienda, empaque, etc.).
+4.	El sistema guarda la etapa y actualiza el avance.
+## Excepciones
+•	Paso 3: Si falta información requerida, se notifica.
+## Frecuencia / Importancia
+•	Frecuencia: 20 veces/día
+•	Importancia: Media
+
+***
+
+# RF-01-04 – Reportes de producción
+
+Campo|	Descripción
+--|--	
+Código |		RF-01-04
+Nombre del requerimiento|		Generar reportes de productores
+Objetivos asociados	|	OBJ-01 Gestionar productores
+Descripción	|	El sistema debe generar reportes de productores activos y su volumen de producción.
+Precondición	|	Debe existir información registrada de productores.
+
 
 
 
