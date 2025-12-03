@@ -1,5 +1,5 @@
 # OBJ-01 – Gestionar productores
-| **Campo**               | **Descripción**                                                                                                                       |
+| Campo              | **Descripción**                                                                                                                       |
 | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
 | ** Código*              | OBJ-01                                                                                                                                |
 | **Nombre del objetivo** | Gestionar productores                                                                                                                 |
