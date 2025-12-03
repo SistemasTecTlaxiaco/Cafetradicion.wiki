@@ -15,174 +15,118 @@
 | **Comentarios**          | Los registros pueden aumentar en temporada de cosecha.                                                                                                                                                                                                                              |
 
 ***
-# OBJ-02 – Gestionar clientes
+# RF–02 Gestión de Clientes
 
-| **Campo**               | **Descripción**                                                                                          |
-| ----------------------- | -------------------------------------------------------------------------------------------------------- |
-| **Código**              | OBJ-02                                                                                                   |
-| **Nombre del objetivo** | Gestionar clientes                                                                                       |
-| **Descripción**         | Administrar la información personal, comercial, clasificación y el historial de compras de los clientes. |
-| **Comentarios**         | Permite ofrecer un mejor servicio y segmentación de clientes.                                            |
-
-## Secuencia normal
-1.	El usuario abre el módulo “Clientes”.
-2.	El sistema muestra formulario de registro.
-3.	El usuario ingresa información personal/comercial.
-4.	El sistema valida duplicados (RFC, teléfono, nombre comercial).
-5.	El sistema registra los datos.
-6.	El sistema muestra confirmación y agrega al cliente a la lista.
-## Excepciones
-•	Paso 4: Si un dato clave ya existe, el sistema lo notifica.
-•	Paso 3: Si falta información obligatoria, no permite avanzar.
-## Frecuencia / Importancia
-•	Frecuencia: 60 veces/día
-•	Importancia: Alta
-
-
+| Campo                    | Detalle                                                                                                                                                                                                                        |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Objetivos asociados**  | OBJ–02: Gestionar clientes.                                                                                                                                                                                                    |
+| **Requisitos asociados** | RF-02-05: Registrar clientes.                                                                                                                                                                                                  |
+| **Descripción**          | El sistema permite registrar clientes con datos personales, comerciales y su clasificación (mayoreo, menudeo, preferente).                                                                                                     |
+| **Precondición**         | El cliente no debe estar previamente registrado.                                                                                                                                                                               |
+| **Secuencia**            | 1. Usuario abre módulo “Clientes”.<br>2. Sistema muestra formulario.<br>3. Usuario ingresa datos personales y clasificación.<br>4. Sistema valida unicidad del cliente.<br>5. Sistema registra cliente y muestra confirmación. |
+| **Postcondición**        | El cliente queda disponible para ventas y pedidos.                                                                                                                                                                             |
+| **Excepciones**          | - Duplicado → se notifica.<br>- Datos incompletos → se solicita corrección.                                                                                                                                                    |
+| **Rendimiento**          | Registro ≤ 5 segundos.                                                                                                                                                                                                         |
+| **Frecuencia esperada**  | 10 registros/día.                                                                                                                                                                                                              |
+| **Estabilidad**          | Alta.                                                                                                                                                                                                                          |
+| **Comentarios**          | Es común registrar más clientes en ferias o temporadas altas.                                                                                                                                                                  |
 ***
 # OBJ-03 – Gestionar productos
 
-| **Campo**               | **Descripción**                                                                                                |
-| ----------------------- | -------------------------------------------------------------------------------------------------------------- |
-| **Código**              | OBJ-03                                                                                                         |
-| **Nombre del objetivo** | Gestionar productos                                                                                            |
-| **Descripción**         | Controlar disponibilidad, precio de compra, precio de venta, atributos del producto y políticas de descuentos. |
-| **Comentarios**         | Esencial para mantener actualizado el catálogo de productos del sistema.                                       |
-
-## Secuencia normal
-1.	El usuario accede al módulo “Productos”.
-2.	El sistema despliega el catálogo y el botón “Agregar producto”.
-3.	El usuario ingresa nombre, categoría, precios y descuentos.
-4.	El sistema valida formatos y disponibilidad.
-5.	El sistema guarda el producto.
-6.	El catálogo se actualiza.
-## Excepciones
-•	Paso 4: Si los precios no son válidos, se notifica.
-•	Paso 3: Si falta algún dato obligatorio, no se registra.
-## Frecuencia / Importancia
-•	Frecuencia: 30 veces/día
-•	Importancia: Alta
-
+| Campo                    | Detalle                                                                                                                                                                                           |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Objetivos asociados**  | OBJ–03: Gestionar productos.                                                                                                                                                                      |
+| **Requisitos asociados** | RF-03-09: Registrar productos con atributos.                                                                                                                                                      |
+| **Descripción**          | El sistema registra productos con nombre, categoría, precios y descuentos.                                                                                                                        |
+| **Precondición**         | El producto no debe existir anteriormente.                                                                                                                                                        |
+| **Secuencia**            | 1. Usuario abre módulo “Productos”.<br>2. Sistema muestra formulario.<br>3. Usuario ingresa atributos del producto.<br>4. Sistema valida existencia en catálogo.<br>5. Sistema registra producto. |
+| **Postcondición**        | El producto queda disponible para venta o inventario.                                                                                                                                             |
+| **Excepciones**          | - Producto ya existe → error.<br>- Precio inválido → solicitud de revisión.                                                                                                                       |
+| **Rendimiento**          | Validación ≤ 3 segundos.                                                                                                                                                                          |
+| **Frecuencia esperada**  | 5–10 registros/semana.                                                                                                                                                                            |
+| **Estabilidad**          | Media.                                                                                                                                                                                            |
+| **Comentarios**          | Importante mantener información actualizada para ventas.                                                                                                                                          |
 
 ***
 # OBJ-04 – Gestionar ventas
-
-| **Campo**               | **Descripción**                                                                                   |
-| ----------------------- | ------------------------------------------------------------------------------------------------- |
-| **Código**              | OBJ-04                                                                                            |
-| **Nombre del objetivo** | Gestionar ventas                                                                                  |
-| **Descripción**         | Registrar ventas, generar comprobantes y administrar cortes de caja diarios asociados a usuarios. |
-| **Comentarios**         | Asegura control financiero y seguimiento de transacciones.                                        |
-
-## Secuencia normal
-1.	El usuario abre el módulo “Ventas”.
-2.	El sistema muestra formulario de venta.
-3.	El usuario selecciona cliente y productos.
-4.	El sistema calcula precios y totales.
-5.	El usuario confirma la venta.
-6.	El sistema genera ticket y registra la operación.
-7.	El sistema actualiza inventario y corte de caja.
-## Excepciones
-•	Paso 3: Si un producto no tiene stock, se notifica.
-•	Paso 5: Si la venta no se confirma, se cancela proceso.
-## Frecuencia / Importancia
-•	Frecuencia: 200 veces/día
-•	Importancia: Vital
-
+| Campo                    | Detalle                                                                                                                                                                                                        |
+| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Objetivos asociados**  | OBJ–04: Gestionar ventas.                                                                                                                                                                                      |
+| **Requisitos asociados** | RF-04-13: Registrar ventas completas.                                                                                                                                                                          |
+| **Descripción**          | El sistema permite registrar ventas con detalle de productos, cantidades, precios y generar tickets.                                                                                                           |
+| **Precondición**         | Debe existir al menos un cliente y productos vigentes.                                                                                                                                                         |
+| **Secuencia**            | 1. Usuario abre módulo “Ventas”.<br>2. Selecciona productos y cantidades.<br>3. El sistema calcula totales y descuentos.<br>4. Usuario confirma la venta.<br>5. Se genera ticket y se registra la transacción. |
+| **Postcondición**        | La venta queda registrada y afecta al inventario.                                                                                                                                                              |
+| **Excepciones**          | - Stock insuficiente → bloqueo.<br>- Error en cálculo → no se registra venta.                                                                                                                                  |
+| **Rendimiento**          | Todo el proceso ≤ 10 segundos.                                                                                                                                                                                 |
+| **Frecuencia esperada**  | 100–300 ventas/día.                                                                                                                                                                                            |
+| **Estabilidad**          | Crítica.                                                                                                                                                                                                       |
+| **Comentarios**          | Las horas pico pueden duplicar la carga.                                                                                                                                                                       |
 
 ***
-# OBJ-05 – Gestionar inventario
-| **Campo**               | **Descripción**                                                                                                                             |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Código**              | OBJ-05                                                                                                                                      |
-| **Nombre del objetivo** | Gestionar inventario                                                                                                                        |
-| **Descripción**         | Administrar insumos relacionados con la producción (como café, empaques), actualizar cantidades, agregar, eliminar y controlar movimientos. |
-| **Comentarios**         | Permite mantener niveles óptimos de stock y evitar pérdidas.                                                                                |
+# RF–05 Gestionar Inventario
 
-## Secuencia normal
-1.	El usuario ingresa al módulo “Inventario”.
-2.	El sistema muestra lista de insumos.
-3.	El usuario selecciona agregar, eliminar o actualizar.
-4.	El sistema valida cantidades y operaciones.
-5.	Registra la acción.
-6.	Actualiza el historial de movimientos.
-## Excepciones
-•	Paso 4: Si la cantidad es inválida o negativa, se cancela.
-•	Eliminar: Si el insumo está en uso, el sistema impide borrarlo.
-## Frecuencia / Importancia
-•	Frecuencia: 10 veces/día
-•	Importancia: Alta
-
+| Campo                    | Detalle                                                                                                                                                                     |
+| ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Objetivos asociados**  | OBJ–05: Gestionar inventario.                                                                                                                                               |
+| **Requisitos asociados** | RF-05-18: Actualizar cantidades.                                                                                                                                            |
+| **Descripción**          | El sistema permite registrar insumos, actualizar cantidades, generar alertas y guardar historial.                                                                           |
+| **Precondición**         | El insumo debe existir o debe ser registrado previamente.                                                                                                                   |
+| **Secuencia**            | 1. Usuario abre “Inventario”.<br>2. Selecciona insumo.<br>3. Elige acción (entrada, salida, ajuste).<br>4. Ingresa cantidad.<br>5. Sistema actualiza y registra movimiento. |
+| **Postcondición**        | Inventario actualizado con movimiento almacenado.                                                                                                                           |
+| **Excepciones**          | - Cantidad negativa o inválida → rechazo.<br>- Insumo no existente → no procede.                                                                                            |
+| **Rendimiento**          | Actualización ≤ 2 segundos.                                                                                                                                                 |
+| **Frecuencia esperada**  | 50 movimientos/día.                                                                                                                                                         |
+| **Estabilidad**          | Alta.                                                                                                                                                                       |
+| **Comentarios**          | Crucial para evitar quiebres de stock.                                                                                                                                      |
 
 ***
-# OBJ-06 – Gestionar y registrar pedidos
-
-| **Campo**               | **Descripción**                                                                                                                                            |
-| ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Código**              | OBJ-06                                                                                                                                                     |
-| **Nombre del objetivo** | Gestionar y registrar pedidos                                                                                                                              |
-| **Descripción**         | Registrar pedidos con detalle de cliente, productos y cantidades; administrar estados (pendiente, en proceso, entregado) y mantener historial por cliente. |
-| **Comentarios**         | Facilita el seguimiento del ciclo completo de atención al cliente.                                                                                         |
-
-## Secuencia normal
-1.	El usuario abre “Pedidos”.
-2.	El sistema muestra lista y opción de nuevo pedido.
-3.	El usuario ingresa cliente, productos y cantidades.
-4.	El sistema registra el estado “Pendiente”.
-5.	El usuario actualiza estado (proceso → entregado).
-6.	El sistema guarda historial del pedido.
-## Excepciones
-•	Paso 3: Si falta información del cliente o producto, se notifica.
-•	Paso 5: Si el pedido no puede entregarse, se mantiene en “pendiente”.
-## Frecuencia / Importancia
-•	Frecuencia: 50 veces/día
-•	Importancia: Muy alta
+# RF–06 Registrar Pedidos
+| Campo                    | Detalle                                                                                                                                                                                        |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Objetivos asociados**  | OBJ–06: Gestionar y registrar pedidos.                                                                                                                                                         |
+| **Requisitos asociados** | RF-06-22: Registrar pedidos completos.                                                                                                                                                         |
+| **Descripción**          | El sistema permite registrar pedidos con detalle de artículos, cliente, cantidades y estado.                                                                                                   |
+| **Precondición**         | El cliente debe estar registrado y los productos disponibles.                                                                                                                                  |
+| **Secuencia**            | 1. Usuario accede a “Pedidos”.<br>2. Selecciona cliente.<br>3. Añade productos y cantidades.<br>4. Sistema establece pedido “Pendiente”.<br>5. Guarda pedido y queda visible para seguimiento. |
+| **Postcondición**        | Pedido registrado con estado inicial.                                                                                                                                                          |
+| **Excepciones**          | - Cliente no existente → error.<br>- Productos sin stock → bloqueo.                                                                                                                            |
+| **Rendimiento**          | Registro ≤ 6 segundos.                                                                                                                                                                         |
+| **Frecuencia esperada**  | 20–50 pedidos/día.                                                                                                                                                                             |
+| **Estabilidad**          | Media–Alta.                                                                                                                                                                                    |
+| **Comentarios**          | Ideal para cafeterías con pedidos recurrentes.                                                                                                                                                 |
 
 
 *** 
-# OBJ-07 – Gestionar usuarios y roles
-| **Campo**               | **Descripción**                                                                                                          |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| **Código**              | OBJ-07                                                                                                                   |
-| **Nombre del objetivo** | Gestionar usuarios y roles                                                                                               |
-| **Descripción**         | Registrar usuarios del sistema y asignar roles como mesero, administrador o gerente, controlando accesos según permisos. |
-| **Comentarios**         | Fundamental para la seguridad y administración interna del sistema.                                                      |
-
-## Secuencia normal
-1.	El administrador ingresa a “Usuarios”.
-2.	El sistema muestra lista y opción registrar.
-3.	Ingresa datos del usuario y rol asignado.
-4.	El sistema valida credenciales.
-5.	El sistema registra usuario.
-6.	Los permisos se aplican automáticamente según el rol.
-## Excepciones
-•	Paso 4: Si las credenciales no cumplen requisitos, se rechaza.
-•	Asignación: Si el rol no existe, el sistema lo notifica.
-## Frecuencia / Importancia
-•	Frecuencia: 10 veces/día
-•	Importancia: Vital para seguridad del sistema
+# RF–07 Registro de Usuarios y Roles
+| Campo                    | Detalle                                                                                                                                                                                    |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Objetivos asociados**  | OBJ–07: Gestionar usuarios y roles.                                                                                                                                                        |
+| **Requisitos asociados** | RF-07-26: Registrar usuarios.                                                                                                                                                              |
+| **Descripción**          | El sistema registra usuarios con credenciales y roles que limitan funcionalidades.                                                                                                         |
+| **Precondición**         | Debe existir un administrador autenticado para registrar nuevos usuarios.                                                                                                                  |
+| **Secuencia**            | 1. Admin abre “Usuarios”.<br>2. Llena formulario de registro.<br>3. Selecciona rol.<br>4. Sistema valida unicidad del nombre de usuario.<br>5. El sistema registra y muestra confirmación. |
+| **Postcondición**        | Usuario creado con permisos definidos.                                                                                                                                                     |
+| **Excepciones**          | - Usuario ya existe.<br>- Contraseña no válida.                                                                                                                                            |
+| **Rendimiento**          | Validación ≤ 2 segundos.                                                                                                                                                                   |
+| **Frecuencia esperada**  | 1–2 usuarios/semana.                                                                                                                                                                       |
+| **Estabilidad**          | Alta.                                                                                                                                                                                      |
+| **Comentarios**          | Crítico para seguridad.                                                                                                                                                                    |
 
 
 ***
-# OBJ-08 – Procesar pagos
-| **Campo**               | **Descripción**                                                                                                         |
-| ----------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| **Código**              | OBJ-08                                                                                                                  |
-| **Nombre del objetivo** | Procesar pagos                                                                                                          |
-| **Descripción**         | Administrar pagos asociados a ventas o pedidos y gestionar múltiples formas de pago (efectivo, tarjeta, transferencia). |
-| **Comentarios**         | Asegura control financiero completo del ciclo de transacciones.                                                         |
-
-## Secuencia normal
-1.	El usuario abre “Pagos”.
-2.	El sistema muestra detalle de venta o pedido asociado.
-3.	El usuario selecciona forma de pago.
-4.	El sistema valida la transacción.
-5.	Registro del pago.
-6.	Se actualizan los reportes financieros.
-## Excepciones
-•	Paso 4: Si el pago falla, se notifica y no se registra.
-•	Paso 3: Si no se selecciona forma de pago válida, se bloquea continuación.
-## Frecuencia / Importancia
-•	Frecuencia: 180 veces/día
-•	Importancia: Vital para operación financiera
+# RF–08 Procesar Pagos
+| Campo                    | Detalle                                                                                                                                               |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Objetivos asociados**  | OBJ–08: Procesar pagos.                                                                                                                               |
+| **Requisitos asociados** | RF-08-31: Soportar múltiples formas de pago.                                                                                                          |
+| **Descripción**          | El sistema registra pagos asociados a pedidos o ventas, permitiendo efectivo, tarjeta y transferencia.                                                |
+| **Precondición**         | Debe existir un pedido o venta registrados.                                                                                                           |
+| **Secuencia**            | 1. Usuario abre “Pagos”.<br>2. Selecciona venta o pedido.<br>3. Selecciona método de pago.<br>4. Ingresa monto.<br>5. Sistema valida y registra pago. |
+| **Postcondición**        | Pago registrado y conciliado.                                                                                                                         |
+| **Excepciones**          | - Monto incorrecto.<br>- Método de pago inválido.                                                                                                     |
+| **Rendimiento**          | Validación ≤ 3 segundos.                                                                                                                              |
+| **Frecuencia esperada**  | 200–300 pagos/día.                                                                                                                                    |
+| **Estabilidad**          | Crítica.                                                                                                                                              |
+| **Comentarios**          | Fundamental para conciliación financiera diaria.                                                                                                      |
 
