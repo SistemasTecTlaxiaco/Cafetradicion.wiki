@@ -1,25 +1,18 @@
-# OBJ-01 – Gestionar productores
-| Campo              | **Descripción**                                                                                                                       |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| ** Código*              | OBJ-01                                                                                                                                |
-| **Nombre del objetivo** | Gestionar productores                                                                                                                 |
-| **Descripción**         | Supervisar el registro y administración de productores, así como la transformación de insumos (como el café) en sus distintas etapas. |
-| **Comentarios**         | Base fundamental para el control de origen y trazabilidad de la producción.                                                         |
+# RF–01 Registro de Productores
 
-## Secuencia normal
-1.	El usuario accede al módulo “Productores”.
-2.	El sistema muestra la lista y la opción de registrar nuevo productor.
-3.	El usuario ingresa datos básicos (nombre, contacto, ubicación).
-4.	El sistema valida que no exista otro productor con duplicidad.
-5.	El sistema almacena el registro.
-6.	El sistema confirma la operación y actualiza la lista.
-## Excepciones
-•	Paso 4: Si los datos ya existen, el sistema notifica y solicita corrección.
-•	Paso 5: Si los datos están incompletos, el sistema no permite guardar.
-## Frecuencia / Importancia
-•	Frecuencia: 50 veces/día
-•	Importancia: Alta
-
+| Campo                    | Detalle                                                                                                                                                                                                                                                                             |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Objetivos asociados**  | OBJ–01: Gestionar productores.                                                                                                                                                                                                                                                      |
+| **Requisitos asociados** | RF-01-01: Registrar productores.                                                                                                                                                                                                                                                    |
+| **Descripción**          | El sistema debe registrar productores con datos básicos como nombre, contacto y ubicación.                                                                                                                                                                                          |
+| **Precondición**         | El productor no debe estar registrado previamente.                                                                                                                                                                                                                                  |
+| **Secuencia**            | 1. El usuario accede al módulo “Productores”.<br>2. El sistema muestra formulario de registro.<br>3. El usuario introduce nombre, contacto, ubicación y datos adicionales.<br>4. El sistema valida que el productor no exista.<br>5. El sistema almacena el registro y lo confirma. |
+| **Postcondición**        | El productor queda registrado y disponible para consultas.                                                                                                                                                                                                                          |
+| **Excepciones**          | - Datos incompletos → se solicita corrección.<br>- Productor duplicado → se notifica.                                                                                                                                                                                               |
+| **Rendimiento**          | Paso 4 debe ejecutarse en ≤ 4 segundos.                                                                                                                                                                                                                                             |
+| **Frecuencia esperada**  | 2–3 registros/día.                                                                                                                                                                                                                                                                  |
+| **Estabilidad**          | Media.                                                                                                                                                                                                                                                                              |
+| **Comentarios**          | Los registros pueden aumentar en temporada de cosecha.                                                                                                                                                                                                                              |
 
 ***
 # OBJ-02 – Gestionar clientes
