@@ -14,7 +14,7 @@
 | **Estabilidad**          | Alta. El proceso no se modifica con frecuencia.                                                                                                                                                         |
 | **Comentarios**          | El flujo puede integrarse luego con recepción de insumos.                                                                                                                                               |
 ***
-|# RF-01.2 |Editar productores |
+| RF-01.2 |Editar productores |
 | -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Campo                | Detalle                                                                                                                                                                                                                                                                                |
 | Objetivos asociados  | OBJ-01: Gestionar productores.                                                                                                                                                                                                                                                         |
@@ -29,9 +29,9 @@
 | Estabilidad          | Alta. Cambios poco frecuentes.                                                                                                                                                                                                                                                         |
 | Comentarios          | El cambio debe reflejarse en reportes históricos manteniendo trazabilidad de modificaciones.                                                                                                                                                                                           |
 ***
-# RF-01.3 Eliminar productores
-| Campo                | Detalle                                                                                                                                                                                                                                                          |
+| RF-01.3 | Eliminar productores|
 | -------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                | Detalle   |                                                                                                                                                                                                                                                       
 | Objetivos asociados  | OBJ-01: Gestionar productores.                                                                                                                                                                                                                                   |
 | Requisitos asociados | RF-01.3: Eliminar productores.                                                                                                                                                                                                                                   |
 | Descripción          | El sistema debe permitir eliminar registros de productores cuando ya no participen en procesos o actividades del sistema.                                                                                                                                        |
@@ -45,10 +45,9 @@
 | Comentarios          | El productor no debe eliminarse físicamente, sino marcarse como inactivo para auditoría.                                                                                                                                                                         |
 
 ***
-# RF–02 Gestionar  Clientes
-
-| Campo                    | Detalle                                                                                                                                                                                                                        |
+|RF–02 |Gestionar  Clientes |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Campo                    | Detalle    |                                                                                                                                                                                                                   
 | **Objetivos asociados**  | OBJ–02: Gestionar clientes.                                                                                                                                                                                                    |
 | **Requisitos asociados** | RF-02-05: Registrar clientes.                                                                                                                                                                                                  |
 | **Descripción**          | El sistema permite registrar clientes con datos personales, comerciales y su clasificación (mayoreo, menudeo, preferente).                                                                                                     |
@@ -61,9 +60,9 @@
 | **Estabilidad**          | Alta.                                                                                                                                                                                                                          |
 | **Comentarios**          | Es común registrar más clientes en ferias o temporadas altas.                                                                                                                                                                  |
 ***
-# RF-02.1 Registrar clientes
-| Campo                    | Detalle                                                                                                                                                                                                 |
+| RF-02.1 | Registrar clientes |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                    | Detalle  |                                                                                                                                                                                               
 | **Objetivos asociados**  | OBJ–02: Gestionar clientes.                                                                                                                                                                             |
 | **Requisitos asociados** | RF-02.1: Registrar clientes.                                                                                                                                                                            |
 | **Descripción**          | El sistema debe permitir registrar clientes con datos básicos: nombre, teléfono, correo y datos fiscales (opcional).                                                                                    |
@@ -76,9 +75,9 @@
 | **Estabilidad**          | Alta.                                                                                                                                                                                                   |
 | **Comentarios**          | Puede conectarse con historial de consumo.
 ***
-# RF-02.2 Editar clientes
-| Campo                | Detalle                                                                                                                                                                                                                                                                    |
-| -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| RF-02.2 | Editar clientes|
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                | Detalle  |                                                                                                                                                                                                                                                                  
 | Objetivos asociados  | OBJ-02: Gestionar clientes.                                                                                                                                                                                                                                                |
 | Requisitos asociados | RF-02.2: Editar clientes.                                                                                                                                                                                                                                                  |
 | Descripción          | El sistema debe permitir modificar los datos de clientes registrados, incluyendo información personal y fiscal.                                                                                                                                                            |
@@ -91,9 +90,9 @@
 | Estabilidad          | Media-Alta. Cambios ocasionales cuando el cliente actualiza información.                                                                                                                                                                                                   |
 | Comentarios          | Debe quedar registro histórico de cambios realizados para auditorías.  |                                                                                                                                                                                                 
 ***
-# RF-02.3 Eliminar clientes
-| Campo                | Detalle                                                                                                                                                                                                                                                     |
+| RF-02.3 | Eliminar clientes |
 | -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                | Detalle |                                                                                                                                                                                                                                                    
 | Objetivos asociados  | OBJ-02: Gestionar clientes.                                                                                                                                                                                                                                 |
 | Requisitos asociados | RF-02.3: Eliminar clientes.                                                                                                                                                                                                                                 |
 | Descripción          | El sistema debe permitir deshabilitar o eliminar clientes que ya no compran o presentan inactividad.                                                                                                                                                        |
@@ -107,10 +106,9 @@
 | Comentarios          | No se elimina físicamente para conservar histórico de ventas y facturación.                                                                                                                                                                                 |
 
 ***
-# OBJ-03 – Gestionar productos
-
-| Campo                    | Detalle                                                                                                                                                                                           |
+| OBJ-03 | Gestionar productos|
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                    | Detalle   |                                                                                                                                                                                        
 | **Objetivos asociados**  | OBJ–03: Gestionar productos.                                                                                                                                                                      |
 | **Requisitos asociados** | RF-03-09: Registrar productos con atributos.                                                                                                                                                      |
 | **Descripción**          | El sistema registra productos con nombre, categoría, precios y descuentos.                                                                                                                        |
@@ -123,9 +121,9 @@
 | **Estabilidad**          | Media.                                                                                                                                                                                            |
 | **Comentarios**          | Importante mantener información actualizada para ventas.                                                                                                                                          |
 ***
-# RF-03.1 Registrar productos
-| Campo                    | Detalle                                                                                                                                                                                                 |
+| RF-03.1 | Registrar productos |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                    | Detalle                                                                                                                                                                                                 |
 | **Objetivos asociados**  | OBJ–03: Gestionar productos.                                                                                                                                                                            |
 | **Requisitos asociados** | RF-03.1: Registrar productos.                                                                                                                                                                           |
 | **Descripción**          | El sistema debe permitir registrar productos indicando precio, disponibilidad y presentación.                                                                                                           |
@@ -138,9 +136,9 @@
 | **Estabilidad**          | Media.                                                                                                                                                                                                  |
 | **Comentarios**          | Puede requerir actualización de descuentos futuros.                                                                                                                                                     |
 ***
-# RF-03.2 Editar productos
+| RF-03.2 | Editar productos |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Campo                | Detalle                                                                                                                                                                                                                                              |
-| -------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Objetivos asociados  | OBJ-03: Gestionar productos.                                                                                                                                                                                                                         |
 | Requisitos asociados | RF-03.2: Modificar datos de productos.                                                                                                                                                                                                               |
 | Descripción          | El sistema debe permitir editar los datos del producto, como nombre, precios, disponibilidad, tipo de presentación y descuentos aplicables.                                                                                                          |
@@ -153,9 +151,9 @@
 | Estabilidad          | Media-Alta.                                                                                                                                                                                                                                          |
 | Comentarios          | Debe conservarse historial de variación de precios.                                                                                                                                                                                                  |
 ***
-# RF-03.3 Eliminar productos
-| Campo                | Detalle                                                                                                                                                                                                                         |
+| RF-03.3 | Eliminar productos |
 | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                | Detalle                                                                                                                                                                                                                         |
 | Objetivos asociados  | OBJ-03: Gestionar productos.                                                                                                                                                                                                    |
 | Requisitos asociados | RF-03.3: Deshabilitar productos.                                                                                                                                                                                                |
 | Descripción          | El sistema debe permitir eliminar o inhabilitar productos cuando ya no estén disponibles para la venta.                                                                                                                         |
@@ -168,9 +166,9 @@
 | Estabilidad          | Alta.                                                                                                                                                                                                                           |
 | Comentarios          | El producto debe quedar en estado “inactivo”, nunca borrarse físicamente.                                                                                                                                                       |
 ***
-# RF-03.4 Actualizar inventario del producto
+| RF-03.4 | Actualizar inventario del producto |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Campo                | Detalle                                                                                                                                                                                                                                             |
-| -------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Objetivos asociados  | OBJ-03: Gestionar productos.                                                                                                                                                                                                                        |
 | Requisitos asociados | RF-03.4: Administrar inventario.                                                                                                                                                                                                                    |
 | Descripción          | El sistema debe permitir aumentar, disminuir o ajustar el inventario de un producto, ya sea por compra, venta, devolución o correcciones administrativas.                                                                                           |
@@ -183,9 +181,10 @@
 | Estabilidad          | Alta.                                                                                                                                                                                                                                               |
 | Comentarios          | Debe registrar fecha, usuario y motivo del ajuste.                                                                                                                                                                                                  |
 ***
-# OBJ-04 – Gestionar ventas
-| Campo                    | Detalle                                                                                                                                                                                                        |
-| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+
+3 OBJ-04  Gestionar ventas 
+| Campo                    | Detalle   | 
+| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |                                                                                                                                                                                                      |
 | **Objetivos asociados**  | OBJ–04: Gestionar ventas.                                                                                                                                                                                      |
 | **Requisitos asociados** | RF-04-13: Registrar ventas completas.                                                                                                                                                                          |
 | **Descripción**          | El sistema permite registrar ventas con detalle de productos, cantidades, precios y generar tickets.                                                                                                           |
@@ -198,9 +197,9 @@
 | **Estabilidad**          | Crítica.                                                                                                                                                                                                       |
 | **Comentarios**          | Las horas pico pueden duplicar la carga.                                                                                                                                                                       |
 ***
-# RF-04.1 Registrar ventas
+| RF-04.1 | Registrar ventas| 
+| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Campo                    | Detalle                                                                                                                                                                                                 |
-| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Objetivos asociados**  | OBJ–04: Gestionar ventas.                                                                                                                                                                               |
 | **Requisitos asociados** | RF-04.1: Registrar ventas.                                                                                                                                                                              |
 | **Descripción**          | El sistema debe permitir registrar ventas indicando productos, cantidades, precios, descuentos y forma de pago.                                                                                         |
@@ -213,9 +212,9 @@
 | **Estabilidad**          | Alta.                                                                                                                                                                                                   |
 | **Comentarios**          | Puede integrarse con el módulo de clientes para ventas personalizadas.                                                                                                                                  |
 ***
-# RF-04.2 Editar venta
-| Campo                | Detalle                                                                                                                                                                                                                                                                               |
+| RF-04.2| Editar venta |
 | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                | Detalle                                                                                                                                                                                                                                                                               |
 | Objetivos asociados  | OBJ-04: Gestionar ventas.                                                                                                                                                                                                                                                             |
 | Requisitos asociados | RF-04.2: Modificar ventas registradas.                                                                                                                                                                                                                                                |
 | Descripción          | El sistema debe permitir editar ventas realizadas en el mismo día, ajustando cantidades, productos, forma de pago o descuentos.                                                                                                                                                       |
@@ -228,9 +227,9 @@
 | Estabilidad          | Media.                                                                                                                                                                                                                                                                                |
 | Comentarios          | Debe registrar nota de auditoría indicando el cambio realizado.                                                                                                                                                                                                                       |
 ***
-#  RF-04.3 Cancelar venta
-| Campo                | Detalle                                                                                                                                                                                                            |
-| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| RF-04.3 |Cancelar venta |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                | Detalle                                                                                                                                                                                                            
 | Objetivos asociados  | OBJ-04: Gestionar ventas.                                                                                                                                                                                          |
 | Requisitos asociados | RF-04.3: Cancelar transacciones.                                                                                                                                                                                   |
 | Descripción          | El sistema debe permitir cancelar una venta y revertir el inventario asignado.                                                                                                                                     |
@@ -243,10 +242,9 @@
 | Estabilidad          | Alta.                                                                                                                                                                                                              |
 | Comentarios          | Debe mantener registro de motivo y usuario responsable.                                                                                                                                                            |
 ***
-# RF-04.4 Registrar corte de caja
-
-| Campo                    | Detalle                                                                                                                                                                                                 |
+| RF-04.4 | Registrar corte de caja |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                    | Detalle                                                                                                                                                                                                 |
 | **Objetivos asociados**  | OBJ–04: Gestionar ventas.                                                                                                                                                                               |
 | **Requisitos asociados** | RF-04.4: Registrar cortes de caja.                                                                                                                                                                      |
 | **Descripción**          | El sistema debe permitir registrar cortes de caja con monto inicial, ventas del periodo y saldo final.                                                                                                 |
@@ -259,9 +257,9 @@
 | **Estabilidad**          | Alta.                                                                                                                                                                                                   |
 | **Comentarios**          | Útil para auditorías y conciliación.    
 ***
-# RF-04.5 Generar comprobante o ticket de venta
-| Campo                | Detalle                                                                                                                                                                                                     |
+|RF-04.5 | Generar comprobante o ticket de venta
 | -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                | Detalle                                                                                                                                                                                                     |
 | Objetivos asociados  | OBJ-04: Gestionar ventas.                                                                                                                                                                                   |
 | Requisitos asociados | RF-04.5: Emitir comprobante.                                                                                                                                                                                |
 | Descripción          | El sistema debe generar un comprobante impreso o digital incluyendo datos de productos, fecha, usuario y forma de pago.                                                                                     |
@@ -291,9 +289,9 @@
 | **Estabilidad**          | Alta.                                                                                                                                                                       |
 | **Comentarios**          | Crucial para evitar quiebres de stock.                                                                                                                                      |
 ***
-# RF-05.1 Registrar entradas de inventario
-| Campo                    | Detalle                                                                                                                                                                                                 |
+ | RF-05.1  | Registrar entradas de inventario  |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                    | Detalle                                                                                                                                                                                                 |
 | **Objetivos asociados**  | OBJ–05: Gestionar inventario.                                                                                                                                                                           |
 | **Requisitos asociados** | RF-05.1: Registrar entradas de inventario.                                                                                                                                                              |
 | **Descripción**          | El sistema debe permitir agregar insumos al inventario indicando cantidad, fecha y proveedor.                                                                                                          |
@@ -306,9 +304,9 @@
 | **Estabilidad**          | Media.                                                                                                                                                                                                  |
 | **Comentarios**          | Útil para trazabilidad de lotes.                                                                                                                                                                        |
 ***
-# RF-05.2 Registrar salidas de inventario
-| Campo                    | Detalle                                                                                                                                                                                                                                                                |
+ | RF-05.2  | Registrar salidas de inventario  |
 | ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                    | Detalle                                                                                                                                                                                                                                                                |
 | **Objetivos asociados**  | OBJ-05: Gestionar inventario.                                                                                                                                                                                                                                          |
 | **Requisitos asociados** | RF-05.2: Registrar salidas de inventario.                                                                                                                                                                                                                              |
 | **Descripción**          | El sistema debe permitir descontar cantidades del inventario por ventas, consumo interno o bajas por daño.                                                                                                                                                             |
@@ -321,9 +319,9 @@
 | **Estabilidad**          | Alta.                                                                                                                                                                                                                                                                  |
 | **Comentarios**          | Se utiliza para ventas, daño, caducidad o ajustes administrativos.                                                                                                                                                                                                     |
 ***
-# RF-05.3 Realizar ajustes de inventario
+| RF-05.3 | Realizar ajustes de inventario |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Campo                    | Detalle                                                                                                                                                                                  |
-| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Objetivos asociados**  | OBJ-05: Gestionar inventario.                                                                                                                                                            |
 | **Requisitos asociados** | RF-05.3: Ajustar valores del inventario.                                                                                                                                                 |
 | **Descripción**          | El sistema debe permitir ajustar cantidades manualmente cuando existan diferencias físicas vs sistema.                                                                                   |
@@ -336,9 +334,9 @@
 | **Estabilidad**          | Media-Alta.                                                                                                                                                                              |
 | **Comentarios**          | Debe guardar responsable, fecha y motivo del ajuste.                                                                                                                                     |
 ***
-# RF-05.4 Generar alertas por bajo stock
-| Campo                    | Detalle                                                                                                                                                                                    |
+| RF-05.4 | Generar alertas por bajo stock |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Campo                    | Detalle                                                                                                                                                                                    |
 | **Objetivos asociados**  | OBJ-05: Gestionar inventario.                                                                                                                                                              |
 | **Requisitos asociados** | RF-05.4: Emitir alertas de stock mínimo.                                                                                                                                                   |
 | **Descripción**          | El sistema debe generar alertas cuando un producto llegue o esté por debajo del nivel mínimo configurado.                                                                                  |
@@ -351,9 +349,9 @@
 | **Estabilidad**          | Alta.                                                                                                                                                                                      |
 | **Comentarios**          | Puede vincularse con pedidos a proveedores.                                                                                                                                                |
 ***
-# RF-05.5 Historial de movimientos de inventario
-| Campo                    | Detalle                                                                                                                                                                                            |
+|  RF-05.5 |  Historial de movimientos de inventario | 
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                    | Detalle                                                                                                                                                                                            |
 | **Objetivos asociados**  | OBJ-05: Gestionar inventario.                                                                                                                                                                      |
 | **Requisitos asociados** | RF-05.5: Registrar historial de movimientos.                                                                                                                                                       |
 | **Descripción**          | El sistema debe guardar un registro completo de entradas, salidas y ajustes del inventario.                                                                                                        |
@@ -382,9 +380,9 @@
 | **Estabilidad**          | Media–Alta.                                                                                                                                                                                    |
 | **Comentarios**          | Ideal para cafeterías con pedidos recurrentes.                                                                                                                                                 |
 ***
-# RF-06.1 Registrar pedidos
-| Campo                    | Detalle                                                                                                                                                                                                 |
+| RF-06.1  | Registrar pedidos |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                    | Detalle                                                                                                                                                                                                 |
 | **Objetivos asociados**  | OBJ–06: Gestionar y registrar pedidos.                                                                                                                                                                  |
 | **Requisitos asociados** | RF-06.1: Registrar pedidos.                                                                                                                                                                             |
 | **Descripción**          | El sistema debe permitir registrar pedidos indicando cliente, productos, cantidades y fecha estimada de entrega.                                                                                        |
@@ -397,9 +395,9 @@
 | **Estabilidad**          | Alta.                                                                                                                                                                                                   |
 | **Comentarios**          | Puede conectarse con ventas para completar el ciclo.                                                                                                                                                    |
 ***
-# RF-06.2 Actualizar estado del pedido
-| Campo                    | Detalle                                                                                                                                                                                                 |
+| RF-06.2 | Actualizar estado del pedido|
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                    | Detalle                                                                                                                                                                                                 |
 | **Objetivos asociados**  | OBJ–06: Gestionar y registrar pedidos.                                                                                                                                                                  |
 | **Requisitos asociados** | RF-06.2: Actualizar estado (pendiente, en preparación, entregado, cancelado).                                                                                                                           |
 | **Descripción**          | El sistema debe permitir actualizar el estado del pedido para reflejar su avance.                                                                                                                       |
@@ -412,9 +410,9 @@
 | **Estabilidad**          | Alta.                                                                                                                                                                                                   |
 | **Comentarios**          | Estados incorrectos generan retrasos y errores en entregas.                                                                                                                                             |
 ***
-# RF-06.3 Registrar entrega de pedido
-| Campo                    | Detalle                                                                                                                                                                                                                                                                             |
+| RF-06.3 | Registrar entrega de pedido |
 | ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                    | Detalle                                                                                                                                                                                                                                                                             |
 | **Objetivos asociados**  | OBJ-06: Gestionar y registrar pedidos.                                                                                                                                                                                                                                              |
 | **Requisitos asociados** | RF-06.3: Registrar entrega del pedido.                                                                                                                                                                                                                                              |
 | **Descripción**          | El sistema debe permitir confirmar la entrega del pedido registrando fecha, método de entrega y responsable.                                                                                                                                                                        |
@@ -427,9 +425,9 @@
 | **Estabilidad**          | Alta.                                                                                                                                                                                                                                                                               |
 | **Comentarios**          | Al cerrarse, puede generar documento de entrega o evidencia digital.                                                                                                                                                                                                                |
 ***
-# RF-06.4 Consultar historial por cliente
+|  RF-06.4 |  Consultar historial por cliente| 
+| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Campo                    | Detalle                                                                                                                                                                                                 |
-| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Objetivos asociados**  | OBJ–06: Gestionar y registrar pedidos.                                                                                                                                                                  |
 | **Requisitos asociados** | RF-06.4: Historial por cliente.                                                                                                                                                                         |
 | **Descripción**          | El sistema debe mostrar el historial de pedidos por cliente, incluyendo fecha, estado y productos.                                                                                                     |
@@ -442,9 +440,9 @@
 | **Estabilidad**          | Media.                                                                                                                                                                                                  |
 | **Comentarios**          | Ayuda a identificar patrones de compra.                                                                                                                                                                 |
 ***
-# RF-06.5 Cancelar pedido
-| Campo                    | Detalle                                                                                                                                                                                      |
+|  RF-06.5 |  Cancelar pedido | 
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                    | Detalle |                                                                                                                                                                                     
 | **Objetivos asociados**  | OBJ-06: Gestionar y registrar pedidos.                                                                                                                                                       |
 | **Requisitos asociados** | RF-06.5: Cancelar pedido.                                                                                                                                                                    |
 | **Descripción**          | El sistema debe permitir cancelar un pedido vigente registrando causa y responsable.                                                                                                         |
@@ -473,9 +471,9 @@
 | **Estabilidad**          | Alta.                                                                                                                                                                                      |
 | **Comentarios**          | Crítico para seguridad.                                                                                                                                                                    |
 ***
-#  RF-07.1 Registrar usuarios
-| Campo                    | Detalle                                                                                                                                                                                                 |
+|   RF-07.1  | Registrar usuarios | 
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                    | Detalle                                                                                                                                                                                                 |
 | **Objetivos asociados**  | OBJ–07: Gestionar usuarios y roles.                                                                                                                                                                     |
 | **Requisitos asociados** | RF-07.1: Registrar usuarios.                                                                                                                                                                            |
 | **Descripción**          | El sistema debe permitir registrar usuarios con datos básicos como nombre, usuario y contraseña.                                                                                                       |
@@ -488,9 +486,9 @@
 | **Estabilidad**          | Alta.                                                                                                                                                                                                   |
 | **Comentarios**          | Requiere cifrado de contraseñas. 
 ***
-#  RF-07.2 Asignar roles a usuarios
+|  RF-07.2 |  Asignar roles a usuarios | 
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Campo                    | Detalle                                                                                                                                                                                                                       |
-| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Objetivos asociados**  | OBJ-07: Gestionar usuarios y roles.                                                                                                                                                                                           |
 | **Requisitos asociados** | RF-07.2: Asignar roles.                                                                                                                                                                                                       |
 | **Descripción**          | El sistema debe permitir asignar uno o varios roles a los usuarios registrados, como administrador, mesero, gerente, entre otros, controlando qué acciones puede ejecutar cada uno.                                           |
@@ -503,9 +501,9 @@
 | **Estabilidad**          | Alta.                                                                                                                                                                                                                         |
 | **Comentarios**          | Es esencial para el control del acceso a información y operaciones críticas.                                                                                                                                                  |
 ***
-# RF-07.3 Modificar usuarios
+|  RF-07.3 |   Modificar usuarios |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | 
 | Campo                    | Detalle                                                                                                                                                                                                                                     |
-| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Objetivos asociados**  | OBJ-07: Gestionar usuarios y roles.                                                                                                                                                                                                         |
 | **Requisitos asociados** | RF-07.3: Modificar usuarios.                                                                                                                                                                                                                |
 | **Descripción**          | El sistema debe permitir modificar datos básicos del usuario como nombre, correo, estado y contraseña.                                                                                                                                      |
@@ -518,7 +516,7 @@
 | **Estabilidad**          | Alta.                                                                                                                                                                                                                                       |
 | **Comentarios**          | No se debe permitir cambio de nombre de usuario si ya está vinculado a registros operativos.                                                                                                                                                |
 ***
-# RF-07.4 Desactivar usuarios
+| **RF-07.4** | Desactivar usuarios |
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Objetivos asociados**  | OBJ-07: Gestionar usuarios y roles.                                                                                                                                                       |
 | **Requisitos asociados** | RF-07.4: Desactivar usuarios.                                                                                                                                                             |
@@ -548,9 +546,9 @@
 | **Estabilidad**          | Crítica.                                                                                                                                              |
 | **Comentarios**          | Fundamental para conciliación financiera diaria.                                                                                                      |
 ***
-# RF-08.1 Configurar formas de pago
-| Campo                    | Detalle                                                                                                                                                                                                 |
+| RF-08.1 | Configurar formas de pago |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                    | Detalle                                                                                                                                                                                                 |
 | **Objetivos asociados**  | OBJ–08: Procesar pagos.                                                                                                                                                                                 |
 | **Requisitos asociados** | RF-08.1: Administrar formas de pago.                                                                                                                                                                    |
 | **Descripción**          | El sistema debe permitir registrar, activar o desactivar formas de pago como efectivo, tarjeta o transferencia.                                                                                         |
@@ -563,9 +561,9 @@
 | **Estabilidad**          | Alta.                                                                                                                                                                                                   |
 | **Comentarios**          | Impacta directamente la operación en caja. 
 ***
-# RF-08.2 Registro de pagos en una venta
-| Campo                    | Detalle                                                                                                                                                                                                 |
+| RF-08.2 | Registro de pagos en una venta |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                    | Detalle                                                                                                                                                                                                 |
 | **Objetivos asociados**  | OBJ–08: Procesar pagos.                                                                                                                                                                                 |
 | **Requisitos asociados** | RF-08.2: Registrar pago(s) durante la venta.                                                                                                                                                            |
 | **Descripción**          | El sistema debe permitir registrar uno o más pagos asociados a una venta.                                                                                                                               |
@@ -578,9 +576,9 @@
 | **Estabilidad**          | Alta.                                                                                                                                                                                                   |
 | **Comentarios**          | Permite pagos mixtos.       
 ***
-# RF-08.3 Registrar pagos posteriores a la venta
-| Campo                    | Detalle                                                                                                                                                                                                       |
+| RF-08.3  | Registrar pagos posteriores a la venta |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                    | Detalle                                                                                                                                                                                                       |
 | **Objetivos asociados**  | OBJ–08: Procesar pagos.                                                                                                                                                                                       |
 | **Requisitos asociados** | RF-08.3: Registrar pagos posteriores a una venta.                                                                                                                                                             |
 | **Descripción**          | El sistema debe permitir agregar pagos adicionales a una venta previamente registrada que no fue liquidada en su totalidad.                                                                                   |
@@ -593,9 +591,9 @@
 | **Estabilidad**          | Alta.                                                                                                                                                                                                         |
 | **Comentarios**          | Útil en abonos, reservas o apartados.                                                                                                                                                                         |
 ***
-# RF-08.4 Generar comprobante de pago
+| RF-08.4 | Generar comprobante de pago |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Campo                    | Detalle                                                                                                                                      |
-| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Objetivos asociados**  | OBJ–08: Procesar pagos.                                                                                                                      |
 | **Requisitos asociados** | RF-08.4: Emitir comprobantes de pago.                                                                                                        |
 | **Descripción**          | El sistema debe generar comprobantes digitales o imprimibles al momento de registrar el pago.                                                |
@@ -608,9 +606,9 @@
 | **Estabilidad**          | Alta.                                                                                                                                        |
 | **Comentarios**          | Debe incluir folio, fecha, monto y método de pago.                                                                                           |
 ***
-# RF-08.5 Consultar historial de pagos por venta o pedido
-| Campo                    | Detalle                                                                                                                                                |
+| RF-08.5  | Consultar historial de pagos por venta o pedido |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Campo                    | Detalle                                                                                                                                                |
 | **Objetivos asociados**  | OBJ–08: Procesar pagos y conciliación.                                                                                                                 |
 | **Requisitos asociados** | RF-08.5: Consultar historial de pagos.                                                                                                                 |
 | **Descripción**          | El sistema debe permitir visualizar todos los pagos asociados a un pedido o venta, mostrando fechas, montos y formas de pago.                          |
