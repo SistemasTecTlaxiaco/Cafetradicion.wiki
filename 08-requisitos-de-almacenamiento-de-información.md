@@ -1,105 +1,35 @@
 # REQUISITOS DE INFORMACION 
 
 ***
-
-
-RI-01 | Información sobre   productores
--- | --
-Objetivos asociados | OBJ–01 Gestionar productores
-Requisitos asociados | RF–01-01 Registro de productores, RF–01-02 Edición, eliminación y consulta, RF–01-03 Supervisión de transformación de insumos, RF–01-04 Reportes de producción
-Descripción | El sistema deberá almacenar información sobre los   productores, sus datos básicos y su actividad productiva.
-Datos específicos | Nombre del productor, Información de contacto, Ubicación geográfica, Etapas de producción del café, Volumen de producción, Estado (activo/inactivo)
-Intervalo temporal | Pasado y presente
-Estabilidad | Alta
-Cometarios | Ninguna
-
-
+# Requisito: Información de Productos
+| Elemento                   | Descripción                                                                                                                                                                                                                                                                                                                                                                                      |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Objetivo asociado**      | ● OBJ–01 Gestionar los productos, servicios y promociones de la plataforma.                                                                                                                                                                                                                                                                                                                      |
+| **Requisitos funcionales** | ● RF–01 Alta de producto <br> ● RF–02 Edición de producto <br> ● RF–03 Eliminación de producto <br> ● RF–04 Programación automática de publicaciones <br> ● RF–05 Integración con plataformas externas (Shein, redes sociales) <br> ● RF–06 Generación de informes de rendimiento <br> ● RF–07 Gestión de promociones, cupones y descuentos <br> ● RF–08 Automatización de respuestas a clientes |
+| **Descripción**            | El sistema deberá almacenar y gestionar toda la información relacionada con los productos y servicios ofrecidos en la plataforma, permitiendo su consulta, análisis y actualización sin depender de fuentes externas.                                                                                                                                                                            |
+| **Datos específicos**      | ● Nombre de producto o servicio <br> ● Categoría y descripción <br> ● Precio, descuentos o cupones aplicables <br> ● Imágenes o archivos multimedia <br> ● Enlaces de compra (Shein u otros marketplaces) <br> ● Estado (activo, inactivo, agotado) <br> ● Fecha y hora de publicación (manual o automática) <br> ● Interacciones de usuarios (clics, reacciones, comentarios)                   |
+| **Intervalo temporal**     | Presente y continuo (actualizable sin interrupciones).                                                                                                                                                                                                                                                                                                                                           |
+| **Estabilidad**            | Alta, los datos deben preservarse aun durante actualizaciones del sistema.                                                                                                                                                                                                                                                                                                                       |
+| **Comentarios**            | Esta información constituye la base operacional del negocio y su correcta gestión impacta en ventas, marketing y análisis de desempeño.                                                                                                                                                                                                                                                          |
 ***
-
-
-RI-02 | Información sobre clientes
--- | --
-Objetivos asociados | OBJ–02 Gestionar clientes
-Requisitos asociados | RF–02-05 Registro de clientes, RF–02-06 Clasificación de clientes, RF–02-07 Historial de compras, RF–02-08 Consulta y actualización
-Descripción | El sistema deberá almacenar los datos personales y comerciales de los clientes, así como su historial de compras.
-Datos específicos | Nombre completo, Datos de contacto, Clasificación (mayoreo, menudeo, preferente), Historial de compras, Fecha de alta
-Intervalo temporal | Pasado y presente
-Estabilidad | Media
-Cometarios | Puede requerir actualización frecuente
-
-
+# Requisito: Información de Usuarios
+| Elemento                   | Descripción                                                                                                                                                                                |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Objetivo asociado**      | ● OBJ–02 Gestionar los clientes, usuarios y compradores de la plataforma.                                                                                                                  |
+| **Requisitos funcionales** | ● RF–09 Registro de usuarios <br> ● RF–10 Edición de perfil <br> ● RF–11 Gestión de historial de compras <br> ● RF–12 Notificaciones personalizadas <br> ● RF–13 Recuperación de cuenta    |
+| **Descripción**            | El sistema deberá gestionar los datos de usuarios registrados, permitiendo su identificación, actividad dentro de la plataforma, preferencias de consumo y datos de contacto.              |
+| **Datos específicos**      | ● Nombre completo <br> ● Número de teléfono <br> ● Correo electrónico <br> ● Historial de compras y consultas <br> ● Preferencias de visualización <br> ● Comentarios o reseñas realizadas |
+| **Intervalo temporal**     | Permanente mientras exista el usuario.                                                                                                                                                     |
+| **Estabilidad**            | Alta (dependiente de políticas de privacidad y respaldo).                                                                                                                                  |
+| **Comentarios**            | Información clave para personalizar experiencia y generar estrategias de fidelización.                                                                                                     |
 ***
-
-
-RI-03 | Información sobre productos
--- | --
-Objetivos asociados | OBJ–03 Gestionar productos
-Requisitos asociados | RF–03-09 Registro de productos, RF–03-10 Actualización de disponibilidad, RF–03-11 Políticas de descuento, RF–03-12 Reportes de catálogo
-Descripción | El sistema deberá almacenar los atributos de cada producto y su disponibilidad en tiempo real.
-Datos específicos | Nombre del producto, Categoría, Precio de compra y venta, Descuentos aplicables, Disponibilidad actual, Fecha de última actualización
-Intervalo temporal | presente
-Estabilidad | Media
-Cometarios | Alta frecuencia de cambios en disponibilidad y precios
-
-***
-
-RI-04 | Información sobre ventas
--- | --
-Objetivos asociados | OBJ–04 Gestionar ventas
-Requisitos asociados | RF–04-13 Registro de ventas, RF–04-14 Generación de tickets, RF–04-15 Corte de caja, RF–04-16 Historial de ventas
-Descripción | El sistema deberá almacenar los detalles de cada venta realizada, incluyendo productos, precios y responsables.
-Datos específicos | Fecha y hora de venta, Productos vendidos, Cantidades y precios, Cliente asociado, Usuario responsable, Ticket generado
-Intervalo temporal | Pasado y presente
-Estabilidad | Alta 
-Cometarios | Información crítica para auditoría
-
-***
-
-RI-05 | Información sobre inventario
--- | --
-Objetivos asociados | OBJ–05 Gestionar inventario
-Requisitos asociados | RF–05-17 Registro de insumos, RF–05-18 Actualización de cantidades, RF–05-19 Gestión de insumos, RF–05-20 Alertas de stock, RF–05-21 Historial de movimientos
-Descripción | El sistema deberá almacenar los movimientos y estado de los insumos utilizados en la producción.
-Datos específicos | Nombre del insumo, Cantidad actual, Tipo de movimiento (entrada/salida/ajuste), Fecha del movimiento, Stock mínimo definido
-Intervalo temporal | Pasado y presente
-Estabilidad | Media
-Cometarios | Requiere sincronización con ventas y producción
-
-***
-
-
-RI-06 | Información sobre pedidos
--- | --
-Objetivos asociados | OBJ–06 Gestionar y registrar pedidos
-Requisitos asociados | RF–06-22 Registro de pedidos, RF–06-23 Estado del pedido, RF–06-24 Historial por cliente, RF–06-25 Consulta de pedidos
-Descripción | El sistema deberá almacenar los pedidos realizados por los clientes, su estado y trazabilidad.
-Datos específicos | Cliente asociado, Productos y cantidades, Estado del pedido (pendiente, en proceso, entregado), Fecha de creación, Historial de cambios
-Intervalo temporal | Pasado y presente
-Estabilidad | Media
-Comentarios | Importante para logística y atención al cliente
-
-***
-
-RI–07 | Información sobre usuarios y roles
--- | --
-Objetivos asociados | OBJ–07 Gestionar usuarios y roles
-Requisitos asociados | RF–07-26 Registro de usuarios, RF–07-27 Asignación de roles, RF–07-28 Restricción por rol, RF–07-29 Bitácora de actividad
-Descripción | El sistema deberá almacenar credenciales, roles y actividades de los usuarios del sistema.
-Datos específicos | Nombre de usuario, Credenciales (usuario/contraseña), Rol asignado, Fecha de alta, Actividades realizadas
-Intervalo temporal | Pasado y presente
-Estabilidad | Alta
-Comentarios | Información sensible, requiere cifrado
-
-***
-
-RI–08 | Información sobre pagos
--- | --
-Objetivos asociados | OBJ–08 Procesar pagos
-Requisitos asociados | RF–08-30 Registro de pagos, RF–08-31 Formas de pago, RF–08-32 Historial de pagos, RF–08-33 Reportes financieros
-Descripción | El sistema deberá almacenar los pagos realizados por clientes, asociados a ventas o pedidos.
-Datos específicos | Monto del pago, Fecha y hora, Forma de pago (efectivo, tarjeta, transferencia), Venta o pedido asociado, Cliente asociado
-Intervalo temporal | Pasado y presente
-Estabilidad | Alta
-Comentarios | Información crítica para conciliación financiera
-
-***
+# equisito: Información de Promociones y Campañas
+| Elemento                   | Descripción                                                                                                                                                                               |
+| -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Objetivo asociado**      | ● OBJ–03 Gestionar estrategias de marketing, promociones e incentivos.                                                                                                                    |
+| **Requisitos funcionales** | ● RF–07 Gestión de cupones y descuentos <br> ● RF–14 Programación de campañas <br> ● RF–06 Informes de rendimiento                                                                        |
+| **Descripción**            | Se registrará la información asociada a campañas promocionales activas y expiradas, su alcance, fechas, descuentos aplicados y resultados obtenidos.                                      |
+| **Datos específicos**      | ● Nombre de campaña <br> ● Productos aplicables <br> ● Valor del descuento <br> ● Duración de vigencia <br> ● Público objetivo <br> ● Métricas asociadas (clics, compras, uso de cupones) |
+| **Intervalo temporal**     | Definido por cada campaña.                                                                                                                                                                |
+| **Estabilidad**            | Media, ya que son registros temporales.                                                                                                                                                   |
+| **Comentarios**            | Información útil para toma de decisiones y análisis de impacto comercial.                                                                                                                 |
