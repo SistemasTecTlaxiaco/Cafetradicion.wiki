@@ -1,4 +1,5 @@
 # RF-01.1 Registrar productores
+
 | Campo                    | Detalle                                                                                                                                                                                                 |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Objetivos asociados**  | OBJ–01: Gestionar productores.                                                                                                                                                                          |
@@ -13,9 +14,9 @@
 | **Estabilidad**          | Alta. El proceso no se modifica con frecuencia.                                                                                                                                                         |
 | **Comentarios**          | El flujo puede integrarse luego con recepción de insumos.                                                                                                                                               |
 ***
-# RF-01.2 Editar productores
-| Campo                | Detalle                                                                                                                                                                                                                                                                                |
+|# RF-01.2 |Editar productores |
 | -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Campo                | Detalle                                                                                                                                                                                                                                                                                |
 | Objetivos asociados  | OBJ-01: Gestionar productores.                                                                                                                                                                                                                                                         |
 | Requisitos asociados | RF-01.2: Actualizar información de productores.                                                                                                                                                                                                                                        |
 | Descripción          | El sistema debe permitir editar la información de productores registrados, modificando campos como nombre, contacto, ubicación y tipo de insumo.                                                                                                                                       |
