@@ -45,9 +45,10 @@
 | Comentarios          | El productor no debe eliminarse físicamente, sino marcarse como inactivo para auditoría.                                                                                                                                                                         |
 
 ***
-|RF–02 |Gestionar  Clientes |
-| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Campo                    | Detalle    |                                                                                                                                                                                                                   
+# RF–02 Gestionar  Clientes 
+
+| Campo                    | Detalle    |   
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |                                                                                                                                                                                                                
 | **Objetivos asociados**  | OBJ–02: Gestionar clientes.                                                                                                                                                                                                    |
 | **Requisitos asociados** | RF-02-05: Registrar clientes.                                                                                                                                                                                                  |
 | **Descripción**          | El sistema permite registrar clientes con datos personales, comerciales y su clasificación (mayoreo, menudeo, preferente).                                                                                                     |
@@ -106,9 +107,9 @@
 | Comentarios          | No se elimina físicamente para conservar histórico de ventas y facturación.                                                                                                                                                                                 |
 
 ***
-| OBJ-03 | Gestionar productos|
-| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Campo                    | Detalle   |                                                                                                                                                                                        
+# RF-03  Gestionar productos
+| Campo                    | Detalle   |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |                                                                                                                                                                                        
 | **Objetivos asociados**  | OBJ–03: Gestionar productos.                                                                                                                                                                      |
 | **Requisitos asociados** | RF-03-09: Registrar productos con atributos.                                                                                                                                                      |
 | **Descripción**          | El sistema registra productos con nombre, categoría, precios y descuentos.                                                                                                                        |
@@ -182,7 +183,7 @@
 | Comentarios          | Debe registrar fecha, usuario y motivo del ajuste.                                                                                                                                                                                                  |
 ***
 
-3 OBJ-04  Gestionar ventas 
+ # RF-04  Gestionar ventas 
 | Campo                    | Detalle   | 
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |                                                                                                                                                                                                      |
 | **Objetivos asociados**  | OBJ–04: Gestionar ventas.                                                                                                                                                                                      |
