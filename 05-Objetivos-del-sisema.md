@@ -23,15 +23,20 @@ OBJ–02 | Gestionar clientes
 | **Estabilidad** | Alta   |
 | **Comentarios** | Contribuye a relaciones personalizadas con clientes mediante datos actualizados y confiables.                                                                    |
 
-OBJ-03 | Gestionar productos
+OBJ–03 | Gestionar productos
 -- | --
-DESCRIPCION | disponibilidad,   precio de compra y descuentos
-COMENTARIOS |  
+| **Elemento**    | **Descripción**                                                                                                                                      |
+| **Descripción** | El sistema permitirá gestionar los productos de la tienda, mostrando disponibilidad, precios actualizados, costos de compra y descuentos aplicables. |
+| **Estabilidad** | Alta                                                                                                                                                 |
+| **Comentarios** | Se prioriza mantener inventario real, evitando diferencias en precios o cantidades.                                                                  | 
 
 OBJ-04 | Gestionar ventas
 -- | --
-DESCRIPCION | Registro de ventas,   registros de corte de caja
-COMENTARIOS |  
+| **Elemento**    | **Descripción**                                                                                                                                          |
+| --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Descripción** | El sistema deberá gestionar el registro de ventas realizadas, permitiendo generar cortes de caja diarios, historial de ventas y emisión de comprobantes. |
+| **Estabilidad** | Alta                                                                                                                                                     |
+| **Comentarios** | Es información clave para análisis financiero y cierres contables.                                                                                       |
 
 
 OBJ-05 | Gestionar inventario
