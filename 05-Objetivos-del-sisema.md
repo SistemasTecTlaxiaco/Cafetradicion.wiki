@@ -16,10 +16,12 @@ OBJ–01 | Gestionar productores |
 | **Comentarios** | Se busca optimizar el seguimiento de productores, garantizando datos precisos y accesibles para futuras compras o auditorías. 
  
 
-OBJ-02 | Gestionar clientes
+OBJ–02 | Gestionar clientes
 -- | --
-DESCRIPCION | el sistema debe registrar, consultar, clasificar y actualizar informacion de los clientes
-COMENTARIOS |  
+| **Elemento**    | **Descripción**       |
+| **Descripción** | El sistema gestionará la información de los clientes, permitiendo su registro, modificación, eliminación, historial de compras y administración de preferencias. |
+| **Estabilidad** | Alta   |
+| **Comentarios** | Contribuye a relaciones personalizadas con clientes mediante datos actualizados y confiables.                                                                    |
 
 OBJ-03 | Gestionar productos
 -- | --
