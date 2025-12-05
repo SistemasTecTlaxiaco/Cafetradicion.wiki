@@ -8,10 +8,13 @@
 
 # OBJETIVOS
 
-OBJ-01 | Gestionar productores
--- | --
-DESCRIPCION | Supervisa la   transformación de insumos de producción(en nuestro caso café)
-COMENTARIOS |  
+OBJ–01 | Gestionar productores |
+| --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+ | **Elemento** | **Descripción** |
+| **Descripción** | El sistema deberá gestionar a los productores registrados, supervisando el proceso de transformación de insumos relacionados con la producción de café, permitiendo su actualización, consulta y registro histórico. |
+| **Estabilidad** | Alta |
+| **Comentarios** | Se busca optimizar el seguimiento de productores, garantizando datos precisos y accesibles para futuras compras o auditorías. 
+ 
 
 OBJ-02 | Gestionar clientes
 -- | --
